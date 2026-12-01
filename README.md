@@ -122,7 +122,7 @@ See the [tool reference](https://whimsical.com/learn/ai/mcp-tools) for details a
 
 ### Claude
 
-Whimsical is a verified connector in Claude's connector directory. Open the [Whimsical connector](https://claude.ai/directory/connectors/whimsical), click **Connect** and sign in to Whimsical.
+Whimsical is in Claude's connector directory. Open the [Whimsical connector](https://claude.ai/directory/connectors/whimsical), click **Connect** and sign in to Whimsical.
 
 ### Claude Code
 
