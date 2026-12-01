@@ -122,7 +122,7 @@ See the [tool reference](https://whimsical.com/learn/ai/mcp-tools) for details a
 
 ### Claude
 
-Whimsical is in Claude's connector directory. Open the [Whimsical connector](https://claude.ai/directory/connectors/whimsical), click **Connect** and sign in to Whimsical.
+Whimsical works with Claude. Open the [Whimsical connector](https://claude.ai/directory/connectors/whimsical) in Claude, click **Connect** and sign in to Whimsical.
 
 ### Claude Code
 
@@ -192,7 +192,7 @@ Any client that supports remote MCP servers over Streamable HTTP can connect wit
 
 ## Authentication
 
-The server uses OAuth 2.1 with PKCE. The first time you connect, your client opens a browser window where you sign in to Whimsical and approve access to your workspace. The agent then works in Whimsical as you, using the access you approved.
+The server uses OAuth 2.1 with PKCE. The first time you connect, your client opens a browser window where you sign in to Whimsical and allow access to your workspace. The agent then works in Whimsical as you, with the access you allowed.
 
 ## Remote and desktop MCP
 
@@ -201,7 +201,7 @@ This repository covers the **remote** MCP server, which Whimsical hosts and reco
 ## FAQ
 
 **Is this the official Whimsical MCP server?**
-Yes. Whimsical builds, hosts and maintains it, and it's listed in the official MCP Registry as `com.whimsical/mcp`. Community-built Whimsical MCP servers also exist; this is the one maintained by Whimsical.
+Yes. Whimsical builds, hosts and maintains it, and publishes it to the MCP Registry as `com.whimsical/mcp`. Community-built Whimsical MCP servers also exist; this is the one maintained by Whimsical.
 
 **Do I need to install or run anything?**
 No. The server runs at `https://mcp.whimsical.com/mcp`. You add the URL to your client and sign in.
