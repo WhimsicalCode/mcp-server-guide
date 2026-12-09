@@ -9,9 +9,7 @@ The official [Whimsical](https://whimsical.com) MCP server. Ask Claude, ChatGPT,
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=whimsical&config=eyJ1cmwiOiJodHRwczovL21jcC53aGltc2ljYWwuY29tL21jcCJ9)
 
-<!-- TODO: demo GIF or screenshot of a prompt in Claude turning into a Whimsical flowchart.
-![A prompt in Claude creating a flowchart in Whimsical](docs/images/demo.gif)
--->
+![Claude Code asked for a signup flowchart, and Claude drawing it on a Whimsical board, its cursor placing each step](docs/images/demo.gif)
 
 ## Quick start
 
