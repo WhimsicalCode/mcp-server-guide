@@ -7,8 +7,6 @@ The official [Whimsical](https://whimsical.com) MCP server. Ask Claude, ChatGPT,
 - **Plan:** every tool works on the free plan, which includes up to 50 board objects a month. Paid plans have no object limit.
 - **Clients:** Claude, Claude Code, ChatGPT, Cursor, VS Code with GitHub Copilot, Grok, Codex, and any client that supports remote MCP servers.
 
-[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=whimsical&config=eyJ1cmwiOiJodHRwczovL21jcC53aGltc2ljYWwuY29tL21jcCJ9)
-
 ![Claude Code asked for a signup flowchart, and Claude drawing it on a Whimsical board, its cursor placing each step](docs/images/demo.gif)
 
 ## Quick start
@@ -142,9 +140,7 @@ Then type `@Whimsical` in any chat. See the [ChatGPT guide](https://whimsical.co
 
 ### Cursor
 
-[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=whimsical&config=eyJ1cmwiOiJodHRwczovL21jcC53aGltc2ljYWwuY29tL21jcCJ9)
-
-Or install the [Whimsical plugin](https://cursor.directory/plugins/whimsical) from Cursor's plugin directory, or add it by hand: open **Cursor → Settings → Cursor Settings → Tools & MCP**, add a new MCP server, and save this configuration:
+Install the [Whimsical plugin](https://cursor.directory/plugins/whimsical) from Cursor's plugin directory, or add the server by hand: open **Cursor → Settings → Cursor Settings → Tools & MCP**, add a new MCP server, and save this configuration:
 
 ```json
 {
