@@ -35,7 +35,7 @@ Each example below is a prompt you can try. The agent creates the file in your W
 
 You get an auto-laid-out flowchart with decision nodes, labeled connectors and a clean top-to-bottom layout. Ask for left-to-right and the agent re-runs the layout.
 
-![Login flowchart created from a prompt](docs/images/flowchart.png)
+![Login flowchart created from a prompt](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/flowchart.png)
 
 ### Sequence diagrams
 
@@ -43,7 +43,7 @@ You get an auto-laid-out flowchart with decision nodes, labeled connectors and a
 
 The agent creates a sequence diagram with one lifeline per actor and the messages between them in order.
 
-![OAuth sequence diagram created from a prompt](docs/images/sequence-diagram.png)
+![OAuth sequence diagram created from a prompt](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/sequence-diagram.png)
 
 ### Architecture diagrams
 
@@ -51,7 +51,7 @@ The agent creates a sequence diagram with one lifeline per actor and the message
 
 The agent lays out the components on a board with service boundaries and connectors showing how requests and data move between them.
 
-![System architecture diagram created from a prompt](docs/images/architecture-diagram.png)
+![System architecture diagram created from a prompt](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/architecture-diagram.png)
 
 ### Mind maps
 
@@ -59,7 +59,7 @@ The agent lays out the components on a board with service boundaries and connect
 
 You get a mind map with the central topic and its branches, laid out horizontally. Ask for a vertical layout to get a top-down tree.
 
-![Mind map created from a prompt](docs/images/mind-map.png)
+![Mind map created from a prompt](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/mind-map.png)
 
 ### Wireframes
 
@@ -67,7 +67,7 @@ You get a mind map with the central topic and its branches, laid out horizontall
 
 The agent builds the screen from wireframe elements (containers, inputs, buttons, icons) with a flexbox layout, so follow-ups like "make the primary button full width" keep everything aligned.
 
-![Settings page wireframe created from a prompt](docs/images/wireframe.png)
+![Settings page wireframe created from a prompt](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/wireframe.png)
 
 ### Sticky notes
 
@@ -75,7 +75,7 @@ The agent builds the screen from wireframe elements (containers, inputs, buttons
 
 You get sticky notes on a board, grouped into the clusters you asked for and laid out automatically, ready for your team to add to and vote on.
 
-![Sprint retro sticky notes created from a prompt](docs/images/sticky-notes.png)
+![Sprint retro sticky notes created from a prompt](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/sticky-notes.png)
 
 ### Docs and tables
 
@@ -83,7 +83,7 @@ You get sticky notes on a board, grouped into the clusters you asked for and lai
 
 Docs support headings, lists, links, code blocks and tables. Tables can also go on a board.
 
-![Technical spec doc created from a prompt](docs/images/doc.png)
+![Technical spec doc created from a prompt](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/doc.png)
 
 ### Work with what's already in your workspace
 
