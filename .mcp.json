@@ -30,9 +30,7 @@
           "get_history": "Get History",
           "get_user_view": "Get User View",
           "send_feedback": "Send Feedback",
-          "upload_attachments": "Upload Attachments",
-          "open_file": "Whimsical",
-          "open_frame_session": "Reopen Whimsical"
+          "upload_attachments": "Upload Attachments"
         }
       }
     }

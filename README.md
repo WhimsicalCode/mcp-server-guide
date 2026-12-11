@@ -7,7 +7,7 @@ The official [Whimsical](https://whimsical.com) MCP server. Ask Claude, ChatGPT,
 - **Plan:** every tool works on the free plan, which includes up to 50 board objects a month. Paid plans have no object limit.
 - **Clients:** Claude, Claude Code, ChatGPT, Cursor, VS Code with GitHub Copilot, Grok, Codex, and any client that supports remote MCP servers.
 
-![Claude Code asked for a signup flowchart, and Claude drawing it on a Whimsical board, its cursor placing each step](docs/images/demo.gif)
+![Claude Code asked for a signup flowchart, and Claude drawing it on a Whimsical board, its cursor placing each step](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/demo.gif)
 
 ## Quick start
 
