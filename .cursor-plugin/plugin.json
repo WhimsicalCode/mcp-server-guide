@@ -1,8 +1,8 @@
 {
   "name": "whimsical",
   "displayName": "Whimsical",
-  "version": "1.1.0",
-  "description": "Whimsical's official MCP server. Create and edit boards, docs, flowcharts, mind maps, sequence diagrams, wireframes, tables and sticky notes, then read, search and comment on anything already in the workspace. OAuth 2.1, no API key; a free Whimsical account can use every tool.",
+  "version": "1.1.1",
+  "description": "Open and edit files at whimsical.com links with Whimsical's official MCP server. Create boards, docs, flowcharts, mind maps, sequence diagrams, wireframes, tables and sticky notes, or search and comment in your workspace. OAuth 2.1, no API key; a free Whimsical account can use every tool.",
   "author": {
     "name": "Whimsical",
     "email": "help@whimsical.com",
