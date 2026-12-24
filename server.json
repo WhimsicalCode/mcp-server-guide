@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.whimsical/mcp",
   "title": "Whimsical",
-  "description": "Open and edit files at whimsical.com links, create boards and docs, or search your workspace.",
+  "description": "Open whimsical.com links, search workspaces, read and edit boards and docs, and create diagrams.",
   "repository": {
     "url": "https://github.com/WhimsicalCode/mcp-server-guide",
     "source": "github"
@@ -20,7 +20,7 @@
       "sizes": ["512x512"]
     }
   ],
-  "version": "1.1.1",
+  "version": "1.1.2",
   "remotes": [
     {
       "type": "streamable-http",
