@@ -1,8 +1,8 @@
 {
   "name": "whimsical",
   "displayName": "Whimsical",
-  "version": "2026.16.5",
-  "description": "Whimsical's official plugin: the Whimsical MCP server and skills for flowcharts, mind maps, sequence diagrams, wireframes, sticky notes, docs and board editing. Create and edit boards and docs, then read, search and comment on anything already in the workspace. OAuth 2.1, no API key; a free Whimsical account can use every tool.",
+  "version": "2026.16.7",
+  "description": "Open, read and edit whimsical.com links, including private boards, docs and folders accessible to the connected account. Search workspaces and manage comments. Create and update visual explanations, flowcharts, sequence diagrams, architecture diagrams, mind maps, wireframes, interactive UI designs, sticky notes, tables and documents with embedded diagrams. Turn code, conversations and ideas into editable, shareable Whimsical files.",
   "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "Whimsical",
