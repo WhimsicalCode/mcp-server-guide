@@ -7,6 +7,8 @@ The official [Whimsical](https://whimsical.com) MCP server. Ask Claude, ChatGPT,
 - **Plan:** every tool works on the free plan, which includes up to 50 board objects a month. Paid plans have no object limit.
 - **Clients:** Claude, Claude Code, ChatGPT, Cursor, VS Code with GitHub Copilot, Grok, Codex, and any client that supports remote MCP servers.
 
+**Diagram a codebase:** [Claude Code setup](#claude-code) · [Codex setup](#codex) · [Terraform to an editable architecture diagram](#diagram-a-codebase-in-claude-code-or-codex) · [Technical design doc](#technical-design-docs)
+
 ![Claude Code asked for a signup flowchart, and Claude drawing it on a Whimsical board, its cursor placing each step](https://raw.githubusercontent.com/WhimsicalCode/mcp-server-guide/assets/demo.gif)
 
 ## Quick start
@@ -24,6 +26,26 @@ https://mcp.whimsical.com/mcp
 ```
 
 Then try: *"Create a flowchart in Whimsical of our user signup flow."* Setup steps for each client are [below](#setup).
+
+## Diagram a codebase in Claude Code or Codex
+
+Your coding agent reads the repository. Whimsical MCP creates the editable shapes and connectors in your workspace. For example, compare Acme Shop's [Terraform](https://github.com/WhimsicalCode/skills/blob/main/docs/examples/architecture-diagram/acme-shop/infra/services.tf) with the [board Claude Code generated](https://whimsical.com/Qdz9P9mdKHpSZPRWMksiD3) using the [Architecture Diagram skill](https://github.com/WhimsicalCode/skills/blob/main/docs/architecture-diagram.md).
+
+To try it with just MCP, open the [Acme Shop folder](https://github.com/WhimsicalCode/skills/tree/main/docs/examples/architecture-diagram/acme-shop) in a local clone of `WhimsicalCode/skills`. Connect [Claude Code](#claude-code) or [Codex](#codex) there and ask:
+
+> Read infra/ and services/. Draw the production AWS architecture on a new Whimsical board. Show how POST /api/orders reaches the fulfilment worker through SQS. Label each ECS service with its desired task count and return the board URL.
+
+### Update the diagram after a code change
+
+In `infra/services.tf`, change `desired_count` from `2` to `4` only for `aws_ecs_service.worker`. Paste your own board URL with this follow-up:
+
+> Compare the Terraform diff with this Whimsical board. Edit the worker label in place, keep its connectors and layout, then read back the board to confirm both counts.
+
+The same board should now show four workers and three Orders API tasks. The agent updates it on request; there's no automatic Git sync.
+
+### Technical design docs
+
+> Write a technical design doc in Whimsical for scaling the workers from two to four. Link the updated board. Add a sequence diagram on a board nested in the doc, tracing one order from the API through SQS to invoice storage and email. Separate what the code shows from what we'd need to measure.
 
 ## What you can build
 
@@ -99,18 +121,17 @@ The agent can search your workspace, read boards and docs (including a PNG snaps
 | --- | --- |
 | `search` | Search the workspace by text, creation date or update date |
 | `fetch` | Read a board, doc or folder by ID, or get a PNG snapshot of a board |
-| `file_tree` | Browse the Private, Shared and team sections and the folders inside them |
+| `get_resources` | Browse workspace files and folders |
 | `how_to` | Look up Whimsical syntax guides before creating flowcharts or wireframes (agents call this on their own) |
-| `create_file` | Create a board, doc or folder, in your Private section unless you choose a folder |
+| `create_resource` | Create a board, doc or folder, including a board inside a doc |
 | `add_board_content` | Add a flowchart, mind map, sequence diagram, sticky notes, table or wireframe to a board |
-| `add_doc_content` | Append markdown to a doc |
-| `edit` | Add, update or delete shapes, text and connectors on a board, edit mind map and sequence diagram nodes, or change blocks in a doc |
-| `wireframe_edit` | Reflow or edit the elements of a wireframe |
-| `auto_layout` | Re-run automatic layout on a flowchart, top to bottom, left to right or other directions |
-| `delete` | Move a file, folder or doc to the trash |
-| `move` | Move a file, folder or doc into another folder |
-| `comment_read` | Read comment threads on a board or doc |
-| `comment_edit` | Create, reply to, edit, resolve, reopen or delete comments |
+| `edit_board` | Update individual objects, such as a worker label, using IDs from `fetch` |
+| `edit_flowchart` | Change the steps and connections in a flowchart |
+| `layout_flowchart` | Re-run automatic layout on a flowchart |
+| `edit_mindmap`, `edit_sequence_diagram`, `edit_wireframe` | Revise a mind map, sequence diagram or wireframe |
+| `edit_doc` | Add or revise text in a technical design doc |
+| `move_resource`, `delete_resource` | Move a file or folder, or send it to the trash |
+| `get_comments`, `edit_comment` | Read and respond to review comments |
 
 See the [tool reference](https://whimsical.com/learn/ai/mcp-tools) for details and more example prompts.
 
@@ -127,6 +148,14 @@ claude mcp add --transport http whimsical https://mcp.whimsical.com/mcp
 ```
 
 Run `/mcp` in Claude Code to sign in.
+
+### Codex
+
+```bash
+codex mcp add whimsical --url https://mcp.whimsical.com/mcp
+```
+
+Sign in through the browser when prompted. If you need to restart sign-in, run `codex mcp login whimsical`. Start `codex` in your repository and try the [architecture diagram example](#diagram-a-codebase-in-claude-code-or-codex).
 
 ### ChatGPT
 
